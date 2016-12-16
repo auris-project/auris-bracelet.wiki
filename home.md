@@ -1,0 +1,1 @@
+File fritzing with the circuit containing the ethernet shield, arduino uno, transistors, along with the led that refers to the motors.[auris_fritzing.fzz](/uploads/dd71c3218870e50dd33a4c068d0785fb/auris_fritzing.fzz)
